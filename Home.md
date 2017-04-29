@@ -4,10 +4,12 @@
 
 
 ## Login Page
-1. 아이디 입력
+1. 아이디 입력  
 2. 비밀번호 입력
 3. 로그인 자동 저장 (Remember me)
-4. 회원 가입 버튼
+4. 로그인 & 회원 가입 버튼  
+4.1 hover 기능; 색 변환
+5. 아이디&비밀번호 입력칸 Placeholder 지정
 
 ## Sign Up Page
 1. 이메일 입력
@@ -15,7 +17,8 @@
 3. 비밀번호 확인 입력 
 
 ##  Main Page
-1. 메뉴바 4가지 카테고리로 구성(sign in out, login, Class list, Todo list)
+1. 메뉴바 4가지 카테고리로 구성(sign in out, login, Class list, Todo list)  
+1.1 카테고리마다 hover 기능 구현 ; 색 변환
 2. 사이드바 구성
 3. 월간 캘린더 구성  
 3.1 오늘 날짜 표시  
@@ -26,7 +29,8 @@
 ##  Class List Page
 1. 수강하는 과목들 목록표
 2. 과목 추가하기
-3. 과목 삭제하기
+3. 과목 삭제하기  
+3.1. 과목추가/삭제 입력칸마다 placeholder 기능 구현
 4. 작성된 모든 노트 테이블안에서 나열  
 4.1 노트 번호  
 4.2 노트 제목  
@@ -47,4 +51,8 @@
 3. 노트 삭제하기
 
 ## Todo List Page
-1. 
+1. 등록할 메세지 입력(add)  
+1.1 Placeholder 지정 (what I have to do is....)
+2. 체크 했을 시 체크표시,줄표시 기능
+3. 삭제 가능
+4. 짝수/홀수번째별로 다른 색 지정
